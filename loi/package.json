@@ -1,0 +1,56 @@
+{
+  "name": "doan-hay-desktop",
+  "productName": "Đoạn Hay",
+  "description": "Chỉ nghe đoạn hay nhất của từng bài",
+  "author": "Đoạn Hay",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "shell.mjs",
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "vn.doanhay.app",
+    "productName": "Đoạn Hay",
+    "executableName": "DoanHay",
+    "electronLanguages": [
+      "vi",
+      "en-US"
+    ],
+    "directories": {
+      "output": "../release"
+    },
+    "files": [
+      "shell.mjs",
+      "content.mjs",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "content",
+        "to": "content"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "doan-hay.ico",
+      "artifactName": "DoanHay-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "shortcutName": "Đoạn Hay",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

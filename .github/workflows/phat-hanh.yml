@@ -1,0 +1,44 @@
+# Mỗi thẻ phiên bản mới (v1.2.3): dựng file cài đặt, cài thử, rồi phát hành.
+name: Phát hành
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Kiểm tra và mở gói cập nhật
+        run: node loi/unpack.mjs
+      - run: npm ci --no-audit --no-fund
+        working-directory: loi
+      - name: Dựng file cài đặt
+        working-directory: loi
+        run: npx electron-builder --win --publish never -c.extraMetadata.version=$VERSION
+      - name: Cài thử
+        shell: pwsh
+        run: |
+          Start-Process release/DoanHay-Setup.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter DoanHay.exe | Select-Object -First 1
+          if (-not $exe) { throw 'Không thấy app sau khi cài' }
+          Get-Process DoanHay -ErrorAction SilentlyContinue | Stop-Process -Force
+          $env:DOAN_DATA = "$env:RUNNER_TEMP/du-lieu"; $env:DOAN_PORT = '4190'
+          Start-Process $exe.FullName
+          $found = $null
+          foreach ($i in 1..60) { try { $found = Invoke-RestMethod http://localhost:4190/api/app; break } catch { Start-Sleep -Milliseconds 500 } }
+          $page = (Invoke-WebRequest http://localhost:4190/ -UseBasicParsing).StatusCode
+          Get-Process DoanHay -ErrorAction SilentlyContinue | Stop-Process -Force
+          if ($found.version -ne $env:VERSION -or $page -ne 200) { throw "App đã cài không chạy đúng bản: $($found.version)" }
+      - name: Phát hành
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" release/DoanHay-Setup.exe goi/update.json goi/cap-nhat-*.gz --title "Đoạn Hay $VERSION" --notes-file notes.txt
