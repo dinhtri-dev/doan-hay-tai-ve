@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "shell": 1,
-  "file": "cap-nhat-1.0.4.gz",
-  "size": 616688,
-  "sha256": "a334bcc8df3bdc2c59620fc61674f6ccd8e023453323e95a8a3e1d6cf1f97d5a",
-  "notes": "Kéo dài một bài thì chỉ bài đó dài ra, bài khác không tự dài theo. App tự ngừng hỏi khi YouTube đang chặn để không bị chặn lâu hơn. Thêm nút Tải nhật ký lỗi trong Thư viện, mục Sao lưu."
+  "file": "cap-nhat-1.0.5.gz",
+  "size": 616990,
+  "sha256": "e5639119627ec901cacc6301609513a7649f5a88c3ac1d74e23d1771bb0643fb",
+  "notes": "Nhạc tự chạy tiếp khi trình phát bị kẹt, nhất là lúc bạn rời app hoặc tắt màn hình."
 }
