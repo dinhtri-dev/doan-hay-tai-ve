@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "shell": 1,
-  "file": "cap-nhat-1.0.1.gz",
-  "size": 366252,
-  "sha256": "396c785350cedb0ddd8f6b5d69370e73671e44a9cff1f095c3785e738c13f938",
-  "notes": "Giao diện mới với 6 bảng màu, kéo thả hàng chờ, ẩn MV; nút Nghe trọn bài; bớt hoặc thêm giây, tua 5 giây và nhớ chỗ bạn đã tua tới."
+  "file": "cap-nhat-1.0.2.gz",
+  "size": 367691,
+  "sha256": "362842a29182d23735ed70d204fc56a23567819cb0a479435ac6d1fbb8c78f91",
+  "notes": "Nghe không ngừng: hết bài cuối app tự phát vòng mới. Mix YouTube lấy đúng danh sách bạn thấy, tối đa 100 bài."
 }
