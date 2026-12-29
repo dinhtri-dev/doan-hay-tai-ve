@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "shell": 1,
-  "file": "cap-nhat-1.0.5.gz",
-  "size": 616990,
-  "sha256": "e5639119627ec901cacc6301609513a7649f5a88c3ac1d74e23d1771bb0643fb",
-  "notes": "Nhạc tự chạy tiếp khi trình phát bị kẹt, nhất là lúc bạn rời app hoặc tắt màn hình."
+  "file": "cap-nhat-1.0.6.gz",
+  "size": 618130,
+  "sha256": "112653e879f280ff91421615e94bc859a78c46f2e064431543509526c2fd98af",
+  "notes": "Đoạn nhạc bắt đầu đúng đầu câu hát, không còn cắt ngang giữa câu."
 }
