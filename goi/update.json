@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "shell": 1,
-  "file": "cap-nhat-1.0.7.gz",
-  "size": 625982,
-  "sha256": "2c9bbd8af75b6fb5c9b419dba451dcf20eab3174438ea7c542482821807c5d45",
-  "notes": "Mở lại app là nghe tiếp chỗ đang dở. Lời bài hát chạy dưới ảnh bìa. Nhạc vào và ra êm dần. Màn tìm bài mới. Sửa lỗi hết đoạn hay mà không qua bài, và lỗi Ẩn MV mà video vẫn hiện.",
-  "signature": "ZBpkxysOPwAX8Wd1UAndQgputdO4BAMVuduQAInlGrAWFUn7DlD+4oLFqwIltC3sF3KbObDfhhk90pGY+YtPDA=="
+  "file": "cap-nhat-1.0.8.gz",
+  "size": 626295,
+  "sha256": "ca2d0bc8a0a9cf7d75fad9d5732cb1713d1c516d3a1a61dbcb08f655790d59f3",
+  "notes": "Quảng cáo dài không còn làm mất bài: app chờ tối đa 2 phút, và tự hiện video lúc chờ để bạn thấy nút Bỏ qua.",
+  "signature": "fs57KBNw0BVzbyCIeJv7g7G4x94DVWkjHOFjs1e3yyKAWv4+aPS0tjp+QJz7Vkl/tbqlOZK8VXcKGqVyIxGRAg=="
 }
