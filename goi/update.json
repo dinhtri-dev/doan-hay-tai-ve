@@ -1,8 +1,9 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "shell": 1,
-  "file": "cap-nhat-1.0.6.gz",
-  "size": 618130,
-  "sha256": "112653e879f280ff91421615e94bc859a78c46f2e064431543509526c2fd98af",
-  "notes": "Đoạn nhạc bắt đầu đúng đầu câu hát, không còn cắt ngang giữa câu."
+  "file": "cap-nhat-1.0.7.gz",
+  "size": 625982,
+  "sha256": "2c9bbd8af75b6fb5c9b419dba451dcf20eab3174438ea7c542482821807c5d45",
+  "notes": "Mở lại app là nghe tiếp chỗ đang dở. Lời bài hát chạy dưới ảnh bìa. Nhạc vào và ra êm dần. Màn tìm bài mới. Sửa lỗi hết đoạn hay mà không qua bài, và lỗi Ẩn MV mà video vẫn hiện.",
+  "signature": "ZBpkxysOPwAX8Wd1UAndQgputdO4BAMVuduQAInlGrAWFUn7DlD+4oLFqwIltC3sF3KbObDfhhk90pGY+YtPDA=="
 }
