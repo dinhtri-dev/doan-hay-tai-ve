@@ -1,9 +1,9 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "shell": 1,
-  "file": "cap-nhat-1.0.8.gz",
-  "size": 626295,
-  "sha256": "ca2d0bc8a0a9cf7d75fad9d5732cb1713d1c516d3a1a61dbcb08f655790d59f3",
-  "notes": "Quảng cáo dài không còn làm mất bài: app chờ tối đa 2 phút, và tự hiện video lúc chờ để bạn thấy nút Bỏ qua.",
-  "signature": "fs57KBNw0BVzbyCIeJv7g7G4x94DVWkjHOFjs1e3yyKAWv4+aPS0tjp+QJz7Vkl/tbqlOZK8VXcKGqVyIxGRAg=="
+  "file": "cap-nhat-1.0.9.gz",
+  "size": 643002,
+  "sha256": "b77475c72a94bf5923592f7b76232e30e0e6e3a47070a90a716f3e641d742656",
+  "notes": "Quả địa cầu pixel: xem nhạc của bạn đến từ nước nào, nửa ngày nửa đêm. Mở bằng nút Địa cầu, hoặc ẩn MV rồi để yên một phút là tự hiện.",
+  "signature": "DdMxm2+eKn6zcgKG5KD+Xc3KlgzLIrxfQEAneF2M3v9GW+xItYtnEl6iht4syFDfQOub0f3QOi3NJQqQ0EnzCg=="
 }
